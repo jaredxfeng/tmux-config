@@ -1,0 +1,9 @@
+name: term2
+root: .
+
+windows:
+  - dev4:
+      layout: even-horizontal   # 2 equal vertical panes
+      panes:
+        - # pane 1 (empty, just starts in root)
+        - # pane 2

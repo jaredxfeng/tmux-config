@@ -1,5 +1,5 @@
-name: dev4
-root: ~/projects/my-project   # ← change this or use `root: .` and cd first
+name: term4
+root: .
 
 windows:
   - dev4:
