@@ -1,0 +1,11 @@
+name: dev4
+root: ~/projects/my-project   # ← change this or use `root: .` and cd first
+
+windows:
+  - dev4:
+      layout: even-horizontal   # 4 equal vertical panes
+      panes:
+        - # pane 1 (empty, just starts in root)
+        - # pane 2
+        - # pane 3
+        - # pane 4
